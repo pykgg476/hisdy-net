@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 385" role="img" aria-labelledby="title description">
+  <title id="title">ビジョン設定型の4段階と、各段階でのイシュー思考</title>
+  <desc id="description">上段にはゴールの見極め、現状とギャップの診断、到達への道筋の見極め、打ち手の整理・実行が並ぶ。診断で得た事実はゴールの見直しに使える。4段階すべてで、下段の問い、仮説、検証、結論の順に考える。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#62708b"/>
+    </marker>
+    <marker id="accent-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#3b5497"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="383" rx="15" fill="#fcfcfe" stroke="#dce1eb" stroke-width="2"/>
+  <g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#202d47">
+    <text x="24" y="44" font-size="27" font-weight="700">ビジョン設定型の4段階</text>
+
+    <path d="M 238 122 V 84 H 77 V 121" fill="none" stroke="#3b5497" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#accent-arrow)"/>
+    <text x="256" y="91" font-size="21" font-weight="500" fill="#325087">診断からゴールを見直す</text>
+
+    <g fill="none" stroke="#62708b" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 140 175 H 153"/>
+      <path d="M 322 175 H 335"/>
+      <path d="M 482 175 H 495"/>
+    </g>
+    <rect x="16" y="128" width="122" height="94" rx="10" fill="#e9effd" stroke="#627bb7" stroke-width="2"/>
+    <rect x="156" y="128" width="164" height="94" rx="10" fill="#ffffff" stroke="#b3bfd2" stroke-width="2"/>
+    <rect x="338" y="128" width="142" height="94" rx="10" fill="#ffffff" stroke="#b3bfd2" stroke-width="2"/>
+    <rect x="498" y="128" width="126" height="94" rx="10" fill="#ffffff" stroke="#b3bfd2" stroke-width="2"/>
+    <g text-anchor="middle" font-size="22" font-weight="700">
+      <text x="77" y="169" fill="#283e75">ゴールの<tspan x="77" dy="29">見極め</tspan></text>
+      <text x="238" y="169">現状とギャップ<tspan x="238" dy="29">の診断</tspan></text>
+      <text x="409" y="169">到達への道筋<tspan x="409" dy="29">の見極め</tspan></text>
+      <text x="561" y="169">打ち手の<tspan x="561" dy="29">整理・実行</tspan></text>
+    </g>
+
+    <path d="M 77 222 V 243 H 561 V 222 M 238 222 V 243 M 409 222 V 243" fill="none" stroke="#7c91ba" stroke-width="2"/>
+    <path d="M 320 243 V 265" fill="none" stroke="#3b5497" stroke-width="2" marker-end="url(#accent-arrow)"/>
+    <rect x="16" y="268" width="608" height="101" rx="10" fill="#eef3ff" stroke="#b1c0e3" stroke-width="2"/>
+    <text x="36" y="304" font-size="24" font-weight="700" fill="#283e75">各段階で繰り返す</text>
+    <g font-size="26" font-weight="700" fill="#283e75" text-anchor="middle">
+      <text x="91" y="349">問い</text>
+      <text x="244" y="349">仮説</text>
+      <text x="396" y="349">検証</text>
+      <text x="549" y="349">結論</text>
+    </g>
+    <g fill="none" stroke="#3b5497" stroke-width="2" marker-end="url(#accent-arrow)">
+      <path d="M 138 339 H 197"/>
+      <path d="M 291 339 H 349"/>
+      <path d="M 443 339 H 502"/>
+    </g>
+  </g>
+</svg>

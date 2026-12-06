@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr"><head><title>§AI過渡期のデザイン_開発プロセス_職能定義のアップデート</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans JP:wght@400;500;600&amp;family=Noto Serif JP:wght@400;500&amp;family=JetBrains Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="Notes"/><meta property="og:title" content="§AI過渡期のデザイン_開発プロセス_職能定義のアップデート"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="§AI過渡期のデザイン_開発プロセス_職能定義のアップデート"/><meta name="twitter:description" content="AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。 1."/><meta property="og:description" content="AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。 1."/><meta property="og:image:alt" content="AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。 1."/><meta property="twitter:domain" content="hisdy.net"/><meta property="og:url" content="https://hisdy.net/p/2f6b9622"/><meta property="twitter:url" content="https://hisdy.net/p/2f6b9622"/><link rel="icon" href="../static/icon.png"/><meta name="description" content="AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。 1."/><meta name="generator" content="Quartz"/><link rel="canonical" href="https://hisdy.net/p/2f6b9622"/><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"§AI過渡期のデザイン_開発プロセス_職能定義のアップデート","description":"AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。 1.","url":"https://hisdy.net/p/2f6b9622","image":"https://hisdy.net/static/og-image.png?v=3","publisher":{"@type":"Organization","name":"Notes","url":"https://hisdy.net/"},"datePublished":"2026-12-06T01:09:27.289Z","dateModified":"2026-12-06T01:09:27.289Z"}</script><link href="../index.css" rel="stylesheet" type="text/css" data-persist="true"/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiL2hvbWUvcnVubmVyL3dvcmsvUEtNLVBlcnNvbmFsL1BLTS1QZXJzb25hbC9xdWFydHovcXVhcnR6L2NvbXBvbmVudHMvc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFJSjtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBOztBQUVBO0VBQ0U7O0FBR0Y7RUFDRTs7QUFJRjtFQUNFO0VBQ0E7RUFDQSIsInNvdXJjZXNDb250ZW50IjpbIi5leHBhbmQtYnV0dG9uIHtcbiAgcG9zaXRpb246IGFic29sdXRlO1xuICBkaXNwbGF5OiBmbGV4O1xuICBmbG9hdDogcmlnaHQ7XG4gIHBhZGRpbmc6IDAuNHJlbTtcbiAgbWFyZ2luOiAwLjNyZW07XG4gIHJpZ2h0OiAwOyAvLyBOT1RFOiByaWdodCB3aWxsIGJlIHNldCBpbiBtZXJtYWlkLmlubGluZS50c1xuICBjb2xvcjogdmFyKC0tZ3JheSk7XG4gIGJvcmRlci1jb2xvcjogdmFyKC0tZGFyayk7XG4gIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgYm9yZGVyOiAxcHggc29saWQ7XG4gIGJvcmRlci1yYWRpdXM6IDVweDtcbiAgb3BhY2l0eTogMDtcbiAgdHJhbnNpdGlvbjogMC4ycztcblxuICAmID4gc3ZnIHtcbiAgICBmaWxsOiB2YXIoLS1saWdodCk7XG4gICAgZmlsdGVyOiBjb250cmFzdCgwLjMpO1xuICB9XG5cbiAgJjpob3ZlciB7XG4gICAgY3Vyc29yOiBwb2ludGVyO1xuICAgIGJvcmRlci1jb2xvcjogdmFyKC0tc2Vjb25kYXJ5KTtcbiAgfVxuXG4gICY6Zm9jdXMge1xuICAgIG91dGxpbmU6IDA7XG4gIH1cbn1cblxucHJlIHtcbiAgJjpob3ZlciA+IC5leHBhbmQtYnV0dG9uIHtcbiAgICBvcGFjaXR5OiAxO1xuICAgIHRyYW5zaXRpb246IDAuMnM7XG4gIH1cbn1cblxuI21lcm1haWQtY29udGFpbmVyIHtcbiAgcG9zaXRpb246IGZpeGVkO1xuICBjb250YWluOiBsYXlvdXQ7XG4gIHotaW5kZXg6IDk5OTtcbiAgbGVmdDogMDtcbiAgdG9wOiAwO1xuICB3aWR0aDogMTAwdnc7XG4gIGhlaWdodDogMTAwdmg7XG4gIG92ZXJmbG93OiBoaWRkZW47XG4gIGRpc3BsYXk6IG5vbmU7XG4gIGJhY2tkcm9wLWZpbHRlcjogYmx1cig0cHgpO1xuICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNSk7XG5cbiAgJi5hY3RpdmUge1xuICAgIGRpc3BsYXk6IGlubGluZS1ibG9jaztcbiAgfVxuXG4gICYgPiAjbWVybWFpZC1zcGFjZSB7XG4gICAgYm9yZGVyOiAxcHggc29saWQgdmFyKC0tbGlnaHRncmF5KTtcbiAgICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1saWdodCk7XG4gICAgYm9yZGVyLXJhZGl1czogNXB4O1xuICAgIHBvc2l0aW9uOiBmaXhlZDtcbiAgICB0b3A6IDUwJTtcbiAgICBsZWZ0OiA1MCU7XG4gICAgdHJhbnNmb3JtOiB0cmFuc2xhdGUoLTUwJSwgLTUwJSk7XG4gICAgaGVpZ2h0OiA4MHZoO1xuICAgIHdpZHRoOiA4MHZ3O1xuICAgIG92ZXJmbG93OiBoaWRkZW47XG5cbiAgICAmID4gLm1lcm1haWQtY29udGVudCB7XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" data-persist="true"/><script src="../prescript.js" type="application/javascript" data-persist="true"></script><script type="application/javascript" data-persist="true">const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://hisdy.net/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://hisdy.net/p/2f6b9622-og-image.webp"/><meta property="og:image:url" content="https://hisdy.net/p/2f6b9622-og-image.webp"/><meta name="twitter:image" content="https://hisdy.net/p/2f6b9622-og-image.webp"/><meta property="og:image:type" content="image/webp"/><script defer src="/_vercel/insights/script.js"></script></head><body data-slug="p/2f6b9622"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">Notes</a></h2><div class="spacer mobile-only"></div><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="ダークモード"><title>ダークモード</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="ライトモード"><title>ライトモード</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div><div class="center"><div class="page-header"><div class="popover-hint"><h1 class="article-title">§AI過渡期のデザイン_開発プロセス_職能定義のアップデート</h1><p show-comma="true" class="content-meta"><span>12 min read</span></p><ul class="tags"><li><a href="../tags/AI" class="internal tag-link">AI</a></li><li><a href="../tags/デザイン" class="internal tag-link">デザイン</a></li><li><a href="../tags/開発プロセス" class="internal tag-link">開発プロセス</a></li><li><a href="../tags/職能" class="internal tag-link">職能</a></li><li><a href="../tags/MoC" class="internal tag-link">MoC</a></li></ul></div></div><article class="popover-hint"><div class="note-date">2025年以前</div>
+<div class="note-updated">2026-11-26</div>
+<blockquote>
+<p>AI技術の急速な進化により、デザインの開発プロセスと職能定義は根本的な変革期を迎えている。本MoCは、この過渡期における変化の構造と対応戦略を体系的に整理する。</p>
+</blockquote>
+<h2 id="1-ai時代のパラダイムシフト">1. AI時代のパラダイムシフト<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#1-ai時代のパラダイムシフト" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="創作プロセスの根本的変化">創作プロセスの根本的変化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#創作プロセスの根本的変化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/f0700c98" class="internal alias" data-slug="p/f0700c98">AI時代の創作は「作る」から「出会う」へのパラダイムシフトを要求する</a> - 生成物との対話的創造</li>
+<li><a href="../p/ce4f58d6" class="internal alias" data-slug="p/ce4f58d6">AIと人間の協働：実行はAI、課題設定は人間の役割</a> - 役割分担の明確化</li>
+<li><a href="../p/fa0834b2" class="internal alias" data-slug="p/fa0834b2">作る役をAIに任せると、思いついた改善を無邪気に試せる</a></li>
+<li><a href="../p/33f53424" class="internal alias" data-slug="p/33f53424">AI時代のクリエイティブワークは生成物からの削り出しプロセスへと変容している</a> - 編集的思考の重要性</li>
+<li><a href="../p/7dcbf3a4" class="internal alias" data-slug="p/7dcbf3a4">AIはパターンマッチングで可能性を生成し、人間はコンテキストから意味を創造し削り出す</a> - 意味創造の独自性</li>
+</ul>
+<h3 id="価値創造の変容">価値創造の変容<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#価値創造の変容" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/83a29322" class="internal alias" data-slug="p/83a29322">AIの本質的価値は反復速度の向上によるクオリティ改善にある</a> - 速度と質の新たな関係</li>
+<li><a href="../p/572469ca" class="internal alias" data-slug="p/572469ca">AI時代における人間の判断力より試行錯誤の速度が成功を左右する</a> - 実験的アプローチの優位性</li>
+<li><a href="../p/62783fd3" class="internal alias" data-slug="p/62783fd3">AIとの共創は人間単独のアウトプットを超える価値を生み出す</a> - 協働の可能性</li>
+</ul>
+<h2 id="2-開発プロセスの進化">2. 開発プロセスの進化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#2-開発プロセスの進化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="プロトタイピングの高速化">プロトタイピングの高速化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#プロトタイピングの高速化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/05bf1b02" class="internal alias" data-slug="p/05bf1b02">AI時代のUXデザインはプロトタイプの高速生成と検証が全てを決定する</a> - 速度の競争優位</li>
+<li><a href="../p/0f7386ff" class="internal alias" data-slug="p/0f7386ff">AIを用いたプロトタイプの迅速な作成とイテレーション</a> - 技術活用の実践</li>
+<li><a href="../p/57626aef" class="internal alias" data-slug="p/57626aef">プロトタイプの高速化は作成コストの最小化と心理的執着の排除によって実現される</a> - 効率化の要因</li>
+<li><a href="../p/5d65db26" class="internal alias" data-slug="p/5d65db26">AI時代のプロダクト開発は高速な言語化・可視化・反復プロセスによって競争優位を実現する</a> - 統合的アプローチ</li>
+</ul>
+<h3 id="ワークフローの変革">ワークフローの変革<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#ワークフローの変革" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/3f2dd8ec" class="internal alias" data-slug="p/3f2dd8ec">AI時代のクリエイティブワークフローは反復的かつ探索的なアプローチへと変化している</a> - 線形から循環へ</li>
+<li><a href="../p/6af0a72e" class="internal alias" data-slug="p/6af0a72e">AIプロダクト開発は探索・プロトタイプ・設計・実装の4段階で進化的に進められる</a> - 段階的進化</li>
+<li><a href="../p/4097ebc7" class="internal alias" data-slug="p/4097ebc7">構築とデザインの関係性は逆転し、反復的構築とジャッジを通したデザイン昇華プロセスが重要性を増している</a> - プロセスの逆転</li>
+<li><a href="../p/4c0a395e" class="internal alias" data-slug="p/4c0a395e">AIにより実装ベースで設計を逆算するプロセスが成立する</a> - 実装→設計の逆プロセス</li>
+<li><a href="../p/57fc3d05" class="internal alias" data-slug="p/57fc3d05">アプリの体験をデザインするにはコードで動く実物が必要である</a> - コードを体験設計の素材として扱う</li>
+<li><a href="../p/4eaae01a" class="internal alias" data-slug="p/4eaae01a">デザインツールはマスターデータ制作からAIへの視覚的インプット生成へと役割を変える</a> - ツール役割の変化</li>
+</ul>
+<h3 id="計画と実行の分離">計画と実行の分離<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#計画と実行の分離" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/a572cc07" class="internal alias" data-slug="p/a572cc07">AIは計画部分と実行部分で使い分ける必要がある</a> - 戦略的活用</li>
+<li><a href="../p/3e5d3774" class="internal alias" data-slug="p/3e5d3774">DiscoveryフェーズこそデザイナーがAIを最大限活用できる領域である</a> - フェーズ別最適化</li>
+</ul>
+<h2 id="3-デザイナーの職能再定義">3. デザイナーの職能再定義<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#3-デザイナーの職能再定義" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="核心的価値の変化">核心的価値の変化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#核心的価値の変化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/98692438" class="internal alias" data-slug="p/98692438">AI時代においてデザイナーの非言語的設計能力はワイヤーフレーム作成の不可代替な価値を生み出す</a> - 身体知の優位性</li>
+<li><a href="../p/84abc9d5" class="internal alias" data-slug="p/84abc9d5">AI時代のデザイナーは視覚的センスと判断力を核心とした専門性への回帰が競争力の源泉となる</a> - 専門性の先鋭化</li>
+<li><a href="../p/ea13516f" class="internal alias" data-slug="p/ea13516f">AI時代においてデザイナーは文脈の翻訳者として生成物を削り出す役割を担う</a> - 翻訳者としての位置づけ</li>
+<li><a href="../p/b3630646" class="internal alias" data-slug="p/b3630646">これからは、認知特性と経験から職能が見えてくる</a></li>
+</ul>
+<h3 id="オーケストレーション能力">オーケストレーション能力<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#オーケストレーション能力" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/8689187d" class="internal alias" data-slug="p/8689187d">AI時代のデザイナーの価値はオーケストレーション能力による統合的価値創造にある</a> - 統合の重要性</li>
+<li><a href="../p/c6def7f9" class="internal alias" data-slug="p/c6def7f9">AI時代のデザイナーの分水嶺は自分の責任範囲をアウトカムまで広げられるかにある</a> - アウトプットからアウトカムへの責任拡張</li>
+<li><a href="../p/c6bcc6ce" class="internal alias" data-slug="p/c6bcc6ce">AI時代のクリエイティブワークでは目的の共有と人間の判断力が成功の鍵となる</a> - 判断の核心</li>
+<li><a href="../p/28ce3a2f" class="internal alias" data-slug="p/28ce3a2f">デザイナーの仕事はAI時代において感情作用と統合的プロトタイピングを中心としたクリエイティブ領域へと回帰する</a> - 感情の設計</li>
+<li><a href="../p/264f9632" class="internal alias" data-slug="p/264f9632">AIに任せると遅いという感覚は、自分の判断が言語化されていないことを測っている</a> - 遅さは判断の未言語化の診断であり、プレイヤーからディレクターへの移行点</li>
+</ul>
+<h3 id="クリエイターへの進化">クリエイターへの進化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#クリエイターへの進化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/3347934f" class="internal alias" data-slug="p/3347934f">AI時代においてデザイナーよりクリエイターとしての思考と能力が生存競争の鍵となる</a> - 役割の拡張</li>
+<li><a href="../p/2e81f0f1" class="internal alias" data-slug="p/2e81f0f1">AI時代の若手デザイナーはメタスキルの習得と自律的成長戦略が競争力の源泉となる</a> - 成長戦略</li>
+</ul>
+<h2 id="4-組織とプロセスの最適化">4. 組織とプロセスの最適化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#4-組織とプロセスの最適化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="design-opsとcreative-ops">Design OpsとCreative Ops<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#design-opsとcreative-ops" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/995fce26" class="internal alias" data-slug="p/995fce26">Design Opsはデザインプロセスを効率化し、チームの生産性を向上させる</a> - プロセス最適化</li>
+<li><a href="../p/bae37101" class="internal alias" data-slug="p/bae37101">Design OpsとCreative Opsの違い</a> - 運用の二軸</li>
+<li><a href="../p/41c907d4" class="internal alias" data-slug="p/41c907d4">Creative Operations</a> - 制作運営の体系化</li>
+</ul>
+<h3 id="チーム構成の進化">チーム構成の進化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#チーム構成の進化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/2d639b31" class="internal alias" data-slug="p/2d639b31">事業フェーズ別のデザイナーおよびデザイン組織の在り方</a> - フェーズ適応</li>
+<li><a href="../p/505429da" class="internal alias" data-slug="p/505429da">デザイン組織の効果的なリソース配分は外部専門性と内部基幹力の適切な組み合わせによって実現される</a> - リソース戦略</li>
+<li><a href="../p/3f4386c6" class="internal alias" data-slug="p/3f4386c6">立ち上げ期とグロース期におけるチーム構成とコミュニケーションコスト</a> - 成長段階別対応</li>
+</ul>
+<h2 id="5-ai活用の実践知">5. AI活用の実践知<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#5-ai活用の実践知" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="効果的な活用方法">効果的な活用方法<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#効果的な活用方法" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/295099d6" class="internal alias" data-slug="p/295099d6">AIを効果的に活用するためには、一般知識が必要なタスクと特殊知識が必要なタスクでその使い方を適切に分けることが重要</a> - タスク分類</li>
+<li><a href="../p/8bd83581" class="internal alias" data-slug="p/8bd83581">AI活用のためのドキュメント管理はコンテキストを保持した質の高い情報整理が不可欠である</a> - 情報管理</li>
+<li><a href="../p/ec12ce5b" class="internal alias" data-slug="p/ec12ce5b">AIを活用したアウトプットは人間の仕上げを前提とした編集可能なフォーマットにすべきである</a> - アウトプット設計</li>
+</ul>
+<h3 id="判断力の醸成">判断力の醸成<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#判断力の醸成" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/f3f2042d" class="internal alias" data-slug="p/f3f2042d">AIアウトプットの批判的検討が思考の解像度を向上させる本質的メカニズムである</a> - 批判的思考</li>
+<li><a href="../p/76a21ca9" class="internal alias" data-slug="p/76a21ca9">AI時代において人間には高次の思考と判断力が不可欠となり、これらのスキルが競争力の源泉となる</a> - 高次思考の重要性</li>
+<li><a href="../p/c64415e3" class="internal alias" data-slug="p/c64415e3">判断力を鍛えるために必要なことは判断経験と失敗からの学び</a> - 経験学習</li>
+</ul>
+<h2 id="6-人間固有の価値領域">6. 人間固有の価値領域<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#6-人間固有の価値領域" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="言語化不可能な領域">言語化不可能な領域<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#言語化不可能な領域" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/f4d937f9" class="internal alias" data-slug="p/f4d937f9">言語化できることは人間の認知活動全体の10パーセント程度に過ぎず、AI時代において身体知の重要性が再認識されている</a> - 身体知の価値</li>
+<li><a href="../p/8971d4cc" class="internal alias" data-slug="p/8971d4cc">クリエイティブワークの複雑性は言語化困難な大量の情報と関連性に依存するため、AIによる高度なデザイン実現には本質的な限界が存在する</a> - 複雑性の壁</li>
+<li><a href="../p/7ca9f645" class="internal alias" data-slug="p/7ca9f645">AIがデザインのクオリティを向上できない本質的理由は人間の感性と経験の不可代替性にある</a> - 感性の独自性</li>
+</ul>
+<h3 id="違和感と直感">違和感と直感<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#違和感と直感" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/8396f484" class="internal alias" data-slug="p/8396f484">デザイナーは自分の「なんか違う」という感覚に敏感である必要がある</a> - 違和感の重要性</li>
+<li><a href="../p/63c1d22d" class="internal alias" data-slug="p/63c1d22d">デザインの質向上は「違和感」の探索に基づく</a> - 質向上のメカニズム</li>
+<li><a href="../p/51576866" class="internal alias" data-slug="p/51576866">AI生成コンテンツの違和感は情報量管理の失敗から生じ、人間の理解とニュアンス感知が質の向上に不可欠である</a> - ニュアンスの検出</li>
+<li><a href="../p/7978f2f0" class="internal alias" data-slug="p/7978f2f0">デザイナーは違和感に早く気づける職能である</a> - 違和感検知という職能の再定義</li>
+</ul>
+<h2 id="7-今後の展望と適応戦略">7. 今後の展望と適応戦略<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#7-今後の展望と適応戦略" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<h3 id="キャリア形成の指針">キャリア形成の指針<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#キャリア形成の指針" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/b1642f0b" class="internal alias" data-slug="p/b1642f0b">AI時代を生き抜くには拡張型の5ステップアプローチが不可欠である</a> - 生存戦略</li>
+<li><a href="../p/be74d515" class="internal alias" data-slug="p/be74d515">AI時代の効果的な仕事術は人間とAIの継続的な対話と協働にある</a> - 協働の実践</li>
+<li><a href="../p/0d6f833d" class="internal alias" data-slug="p/0d6f833d">生産はシステムの仕事、創造は人の仕事である</a> - 仕事の分担再設計と組織への含意</li>
+<li><a href="../p/29700fb6" class="internal alias" data-slug="p/29700fb6">食いっぱぐれないための人生戦略</a> - 長期的視座</li>
+</ul>
+<h3 id="市場と競争の変化">市場と競争の変化<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#市場と競争の変化" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h3>
+<ul>
+<li><a href="../p/2d51e40b" class="internal alias" data-slug="p/2d51e40b">AIネイティブスタートアップのデザインは従来の10倍速での価値創造と市場適合を実現する必要がある</a> - 速度の要求</li>
+<li><a href="../p/7ce5f1e0" class="internal alias" data-slug="p/7ce5f1e0">AI時代のコストリーダーシップ戦略</a> - 競争戦略の変化</li>
+<li><a href="../p/3f7708d1" class="internal alias" data-slug="p/3f7708d1">シリコンバレーモデルの終焉は新たなイノベーション創出パラダイムへの転換を示唆している</a> - パラダイムの転換</li>
+</ul>
+<h2 id="関連moc">関連MoC<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#関連moc" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../p/76a5618e" class="internal alias" data-slug="p/76a5618e">§AIとデザインの実践的統合_プロセスとツールの体系</a></li>
+<li><a href="../p/303c917e" class="internal alias" data-slug="p/303c917e">§AI時代のデザイン_設計と意匠の分離とクリエイティブワークの未来</a></li>
+<li><a href="../p/1abdc2f6" class="internal alias" data-slug="p/1abdc2f6">§現場でのAI活用についての考え方</a></li>
+</ul>
+<h2 id="参考文献">参考文献<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#参考文献" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li><a href="../p/0817b845" class="internal alias" data-slug="p/0817b845">AI時代のデザイナーキャリア</a></li>
+</ul>
+<hr/>
+<p><em>最終更新: 2026-11-26</em><br/>
+<em>タグ: <span class="tag-link internal alias broken">AI</span> <span class="tag-link internal alias broken">デザイン</span> <span class="tag-link internal alias broken">開発プロセス</span> <span class="tag-link internal alias broken">職能</span> <span class="tag-link internal alias broken">MoC</span></em></p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="graph"><h3>グラフビュー</h3><div class="graph-outer"><div class="graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:1,&quot;scale&quot;:1,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.3,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.4,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:false,&quot;enableRadial&quot;:false}"></div><button class="global-graph-icon" aria-label="Global Graph"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 55 55" fill="currentColor" xml:space="preserve"><path d="M49,0c-3.309,0-6,2.691-6,6c0,1.035,0.263,2.009,0.726,2.86l-9.829,9.829C32.542,17.634,30.846,17,29,17
+                s-3.542,0.634-4.898,1.688l-7.669-7.669C16.785,10.424,17,9.74,17,9c0-2.206-1.794-4-4-4S9,6.794,9,9s1.794,4,4,4
+                c0.74,0,1.424-0.215,2.019-0.567l7.669,7.669C21.634,21.458,21,23.154,21,25s0.634,3.542,1.688,4.897L10.024,42.562
+                C8.958,41.595,7.549,41,6,41c-3.309,0-6,2.691-6,6s2.691,6,6,6s6-2.691,6-6c0-1.035-0.263-2.009-0.726-2.86l12.829-12.829
+                c1.106,0.86,2.44,1.436,3.898,1.619v10.16c-2.833,0.478-5,2.942-5,5.91c0,3.309,2.691,6,6,6s6-2.691,6-6c0-2.967-2.167-5.431-5-5.91
+                v-10.16c1.458-0.183,2.792-0.759,3.898-1.619l7.669,7.669C41.215,39.576,41,40.26,41,41c0,2.206,1.794,4,4,4s4-1.794,4-4
+                s-1.794-4-4-4c-0.74,0-1.424,0.215-2.019,0.567l-7.669-7.669C36.366,28.542,37,26.846,37,25s-0.634-3.542-1.688-4.897l9.665-9.665
+                C46.042,11.405,47.451,12,49,12c3.309,0,6-2.691,6-6S52.309,0,49,0z M11,9c0-1.103,0.897-2,2-2s2,0.897,2,2s-0.897,2-2,2
+                S11,10.103,11,9z M6,51c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S8.206,51,6,51z M33,49c0,2.206-1.794,4-4,4s-4-1.794-4-4
+                s1.794-4,4-4S33,46.794,33,49z M29,31c-3.309,0-6-2.691-6-6s2.691-6,6-6s6,2.691,6,6S32.309,31,29,31z M47,41c0,1.103-0.897,2-2,2
+                s-2-0.897-2-2s0.897-2,2-2S47,39.897,47,41z M49,10c-2.206,0-4-1.794-4-4s1.794-4,4-4s4,1.794,4,4S51.206,10,49,10z"></path></svg></button></div><div class="global-graph-outer"><div class="global-graph-container" data-cfg="{&quot;drag&quot;:true,&quot;zoom&quot;:true,&quot;depth&quot;:-1,&quot;scale&quot;:0.8,&quot;repelForce&quot;:0.5,&quot;centerForce&quot;:0.2,&quot;linkDistance&quot;:30,&quot;fontSize&quot;:0.4,&quot;opacityScale&quot;:1,&quot;showTags&quot;:true,&quot;removeTags&quot;:[],&quot;focusOnHover&quot;:true,&quot;enableRadial&quot;:true}"></div></div></div><div class="toc"><button type="button" class="toc-header" aria-controls="toc-33" aria-expanded="true"><h3>目次</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#1-ai時代のパラダイムシフト" data-for="1-ai時代のパラダイムシフト">1. AI時代のパラダイムシフト</a></li><li class="depth-1"><a href="#創作プロセスの根本的変化" data-for="創作プロセスの根本的変化">創作プロセスの根本的変化</a></li><li class="depth-1"><a href="#価値創造の変容" data-for="価値創造の変容">価値創造の変容</a></li><li class="depth-0"><a href="#2-開発プロセスの進化" data-for="2-開発プロセスの進化">2. 開発プロセスの進化</a></li><li class="depth-1"><a href="#プロトタイピングの高速化" data-for="プロトタイピングの高速化">プロトタイピングの高速化</a></li><li class="depth-1"><a href="#ワークフローの変革" data-for="ワークフローの変革">ワークフローの変革</a></li><li class="depth-1"><a href="#計画と実行の分離" data-for="計画と実行の分離">計画と実行の分離</a></li><li class="depth-0"><a href="#3-デザイナーの職能再定義" data-for="3-デザイナーの職能再定義">3. デザイナーの職能再定義</a></li><li class="depth-1"><a href="#核心的価値の変化" data-for="核心的価値の変化">核心的価値の変化</a></li><li class="depth-1"><a href="#オーケストレーション能力" data-for="オーケストレーション能力">オーケストレーション能力</a></li><li class="depth-1"><a href="#クリエイターへの進化" data-for="クリエイターへの進化">クリエイターへの進化</a></li><li class="depth-0"><a href="#4-組織とプロセスの最適化" data-for="4-組織とプロセスの最適化">4. 組織とプロセスの最適化</a></li><li class="depth-1"><a href="#design-opsとcreative-ops" data-for="design-opsとcreative-ops">Design OpsとCreative Ops</a></li><li class="depth-1"><a href="#チーム構成の進化" data-for="チーム構成の進化">チーム構成の進化</a></li><li class="depth-0"><a href="#5-ai活用の実践知" data-for="5-ai活用の実践知">5. AI活用の実践知</a></li><li class="depth-1"><a href="#効果的な活用方法" data-for="効果的な活用方法">効果的な活用方法</a></li><li class="depth-1"><a href="#判断力の醸成" data-for="判断力の醸成">判断力の醸成</a></li><li class="depth-0"><a href="#6-人間固有の価値領域" data-for="6-人間固有の価値領域">6. 人間固有の価値領域</a></li><li class="depth-1"><a href="#言語化不可能な領域" data-for="言語化不可能な領域">言語化不可能な領域</a></li><li class="depth-1"><a href="#違和感と直感" data-for="違和感と直感">違和感と直感</a></li><li class="depth-0"><a href="#7-今後の展望と適応戦略" data-for="7-今後の展望と適応戦略">7. 今後の展望と適応戦略</a></li><li class="depth-1"><a href="#キャリア形成の指針" data-for="キャリア形成の指針">キャリア形成の指針</a></li><li class="depth-1"><a href="#市場と競争の変化" data-for="市場と競争の変化">市場と競争の変化</a></li><li class="depth-0"><a href="#関連moc" data-for="関連moc">関連MoC</a></li><li class="depth-0"><a href="#参考文献" data-for="参考文献">参考文献</a></li><li class="overflow-end"></li></ul></div></div><footer class><ul></ul></footer></div></div></body><script type="application/javascript" data-persist="true">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module" data-persist="true">function E(a,e){if(!a)return;function t(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function n(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}a?.addEventListener("click",t),window.addCleanup(()=>a?.removeEventListener("click",t)),document.addEventListener("keydown",n),window.addCleanup(()=>document.removeEventListener("keydown",n))}function f(a){for(;a.firstChild;)a.removeChild(a.firstChild)}var m=class{constructor(e,t){this.container=e;this.content=t;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),t=this.onMouseMove.bind(this),n=this.onMouseUp.bind(this),o=this.onTouchStart.bind(this),r=this.onTouchMove.bind(this),i=this.onTouchEnd.bind(this),s=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",t),document.addEventListener("mouseup",n),this.container.addEventListener("touchstart",o,{passive:!1}),document.addEventListener("touchmove",r,{passive:!1}),document.addEventListener("touchend",i),window.addEventListener("resize",s),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",t),()=>document.removeEventListener("mouseup",n),()=>this.container.removeEventListener("touchstart",o),()=>document.removeEventListener("touchmove",r),()=>document.removeEventListener("touchend",i),()=>window.removeEventListener("resize",s))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let t=this.createButton("+",()=>this.zoom(.1)),n=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(n),e.appendChild(o),e.appendChild(t),this.container.appendChild(e)}createButton(e,t){let n=document.createElement("button");return n.textContent=e,n.className="mermaid-control-button",n.addEventListener("click",t),window.addCleanup(()=>n.removeEventListener("click",t)),n}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}onTouchStart(e){if(e.touches.length!==1)return;this.isDragging=!0;let t=e.touches[0];this.startPan={x:t.clientX-this.currentPan.x,y:t.clientY-this.currentPan.y}}onTouchMove(e){if(!this.isDragging||e.touches.length!==1)return;e.preventDefault();let t=e.touches[0];this.currentPan={x:t.clientX-this.startPan.x,y:t.clientY-this.startPan.y},this.updateTransform()}onTouchEnd(){this.isDragging=!1}zoom(e){let t=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),n=this.content.getBoundingClientRect(),o=n.width/2,r=n.height/2,i=t-this.scale;this.currentPan.x-=o*i,this.currentPan.y-=r*i,this.scale=t,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){let t=this.content.querySelector("svg").getBoundingClientRect(),n=t.width/this.scale,o=t.height/this.scale;this.scale=1,this.currentPan={x:(this.container.clientWidth-n)/2,y:(this.container.clientHeight-o)/2},this.updateTransform()}},T=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],y;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;y||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let t=y.default,n=new WeakMap;for(let r of e)n.set(r,r.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let c=n.get(s);c&&(s.innerHTML=c)}let r=T.reduce((s,c)=>(s[c]=window.getComputedStyle(document.documentElement).getPropertyValue(c),s),{}),i=document.documentElement.getAttribute("saved-theme")==="dark";t.initialize({startOnLoad:!1,securityLevel:"loose",theme:i?"dark":"base",themeVariables:{fontFamily:r["--codeFont"],primaryColor:r["--light"],primaryTextColor:r["--darkgray"],primaryBorderColor:r["--tertiary"],lineColor:r["--darkgray"],secondaryColor:r["--secondary"],tertiaryColor:r["--tertiary"],clusterBkg:r["--light"],edgeLabelBackground:r["--highlight"]}}),await t.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let r=0;r<e.length;r++){let v=function(){let g=l.querySelector("#mermaid-space"),h=l.querySelector(".mermaid-content");if(!h)return;f(h);let w=i.querySelector("svg").cloneNode(!0);h.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new m(g,h)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},i=e[r],s=i.parentElement,c=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(c),L=c.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),E(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript" data-persist="true"></script><script src="../postscript.js" type="module" data-persist="true"></script></html>

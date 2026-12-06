@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 469" role="img" aria-labelledby="title description">
+  <title id="title">一つの仕事の中で問題解決の型が入れ子になる</title>
+  <desc id="description">デザイン組織の未来像を考えるビジョン設定型の仕事から、AI活用の停滞を解消するギャップフィル型の仕事と、非デザイナーの役割を構想する別のビジョン設定型の仕事に分かれる。役割を構想する過程で品質基準に合意すると、合意した制作品質に戻すギャップフィル型の仕事が生まれる。それぞれの型は、その仕事で目指す姿が定まっているかで決まる。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 8 4 L 0 8 Z" fill="#62708b"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="467" rx="15" fill="#fcfcfe" stroke="#dce1eb" stroke-width="2"/>
+  <g font-family="Hiragino Sans, Yu Gothic, Meiryo, sans-serif" fill="#202d47">
+    <text x="24" y="44" font-size="27" font-weight="700">目指す姿は定まっているか</text>
+
+    <g fill="none" stroke="#62708b" stroke-width="2">
+      <path d="M 320 151 V 176 H 166 V 197" marker-end="url(#arrow)"/>
+      <path d="M 320 176 H 474 V 197" marker-end="url(#arrow)"/>
+      <path d="M 474 309 V 349" marker-end="url(#arrow)"/>
+    </g>
+    <text x="460" y="337" font-size="21" text-anchor="end" fill="#465775">品質基準に合意</text>
+
+    <g fill="#e9effd" stroke="#7189c6" stroke-width="2">
+      <rect x="144" y="66" width="352" height="85" rx="10"/>
+      <rect x="332" y="200" width="284" height="109" rx="10"/>
+    </g>
+    <g fill="#e9f5f0" stroke="#6e9d91" stroke-width="2">
+      <rect x="24" y="200" width="284" height="109" rx="10"/>
+      <rect x="332" y="352" width="284" height="93" rx="10"/>
+    </g>
+    <g font-size="21" font-weight="700" text-anchor="middle">
+      <text x="320" y="96" fill="#304b87">ビジョン設定型・未確定</text>
+      <text x="474" y="231" fill="#304b87">ビジョン設定型・未確定</text>
+      <text x="166" y="231" fill="#1e6457">ギャップフィル型・確定</text>
+      <text x="474" y="385" fill="#1e6457">ギャップフィル型・確定</text>
+    </g>
+    <g font-size="25" font-weight="700" text-anchor="middle">
+      <text x="320" y="130">デザイン組織の未来像</text>
+      <text x="166" y="275">AI活用の停滞を解消</text>
+      <text x="474" y="264">非デザイナーの<tspan x="474" dy="29">役割を構想</tspan></text>
+      <text x="474" y="421" font-size="23">合意した制作品質に戻す</text>
+    </g>
+  </g>
+</svg>

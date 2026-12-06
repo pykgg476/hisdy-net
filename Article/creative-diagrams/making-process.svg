@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="process-diagram" viewBox="0 26 680 632" role="img" aria-labelledby="diagram-title diagram-desc" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, SF Mono, Menlo, Hiragino Sans, Noto Sans JP, monospace">
+<rect x="0" y="26" width="680" height="666" fill="var(--diagram-paper)"/>
+<style>
+.process-diagram { --diagram-paper: #fafaf9; --diagram-node: #fafaf9; --diagram-node-line: #78716c; --diagram-text: #44403c; --diagram-line: #78716c; }
+@media (prefers-color-scheme: dark) { .process-diagram { --diagram-paper: #0c0a09; --diagram-node: #1f2020; --diagram-node-line: #cccccc; --diagram-text: #a8a29e; --diagram-line: #78716c; } }
+:root[saved-theme="light"] .process-diagram { --diagram-paper: #fafaf9; --diagram-node: #fafaf9; --diagram-node-line: #78716c; --diagram-text: #44403c; --diagram-line: #78716c; }
+:root[saved-theme="dark"] .process-diagram { --diagram-paper: #0c0a09; --diagram-node: #1f2020; --diagram-node-line: #cccccc; --diagram-text: #a8a29e; --diagram-line: #78716c; }
+</style>
+<title id="diagram-title">軸から育てるものづくりのプロセス</title>
+<desc id="diagram-desc">欲しいものから作品の軸を決める。軸は一番欲しい瞬間を支えるもの。軸になる部分の試作と企画を広げる往復で構想を育て、往復の途中で軸になる部分を数人に見せ、反応を材料にする。制作に使える形にまとめ、素材と組み立ての往復で作り込み、最後に公開して選ばれ続けるか確かめる。公開の前までは作り手の欲しいが判断の基準で、公開で他の人の反応に変わる。後から重い条件は並行して先に確かめる。</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="var(--diagram-line)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g font-size="12" fill="var(--diagram-text)">
+<line x1="120" y1="40" x2="120" y2="560" stroke="var(--diagram-line)" stroke-width="1"/>
+<text x="40" y="286">判断の基準</text><text x="40" y="304">作り手の</text><text x="40" y="322">「欲しい」</text>
+<line x1="120" y1="586" x2="120" y2="642" stroke="var(--diagram-line)" stroke-width="1"/>
+<text x="40" y="609">判断の基準</text><text x="40" y="627">他の人の反応</text>
+</g>
+<g>
+<rect class="box" x="240" y="40" width="280" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="380" y="63" font-size="14" font-weight="400" fill="var(--diagram-text)" text-anchor="middle">① 欲しいものから、軸を決める</text>
+<text x="380" y="82" font-size="12" fill="var(--diagram-text)" text-anchor="middle">一番欲しい瞬間を支えるもの</text>
+</g>
+<g text-anchor="middle">
+<line x1="520" y1="68" x2="546" y2="68" stroke="var(--diagram-line)" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="548" y="40" width="92" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="594" y="63" font-size="14" font-weight="400" fill="var(--diagram-text)">先に確認</text>
+<text x="594" y="81" font-size="12" fill="var(--diagram-text)">審査など</text>
+<line x1="380" y1="96" x2="380" y2="126" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="135" y="130" width="490" height="196" fill="none" stroke="var(--diagram-line)" stroke-width="1"/>
+<text x="151" y="154" font-size="12" fill="var(--diagram-text)" text-anchor="start">企画を育てる往復</text>
+<rect x="150" y="170" width="215" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="257" y="193" font-size="14" font-weight="400" fill="var(--diagram-text)">② 軸になる部分を試作する</text>
+<text x="257" y="211" font-size="12" fill="var(--diagram-text)">いけるかを見る</text>
+<rect x="395" y="170" width="215" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="502" y="193" font-size="14" font-weight="400" fill="var(--diagram-text)">③ 見て企画を広げる</text>
+<text x="502" y="211" font-size="12" fill="var(--diagram-text)">残す・足す・広げる</text>
+<line x1="368" y1="188" x2="391" y2="188" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="392" y1="208" x2="369" y2="208" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="300" y="250" width="160" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="380" y="273" font-size="14" font-weight="400" fill="var(--diagram-text)">数人に見せる</text>
+<text x="380" y="291" font-size="12" fill="var(--diagram-text)">反応を材料にする</text>
+<path d="M257 226 L257 278 L296 278" fill="none" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M460 278 L502 278 L502 230" fill="none" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="380" y1="326" x2="380" y2="346" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="240" y="350" width="280" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="380" y="373" font-size="14" font-weight="400" fill="var(--diagram-text)">④ 制作に使える形にまとめる</text>
+<text x="380" y="391" font-size="12" fill="var(--diagram-text)">設定・プロンプト表・ワイヤー</text>
+<line x1="380" y1="406" x2="380" y2="432" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="135" y="436" width="490" height="124" fill="none" stroke="var(--diagram-line)" stroke-width="1"/>
+<text x="151" y="460" font-size="12" fill="var(--diagram-text)" text-anchor="start">⑤ 作り込む往復</text>
+<rect x="150" y="476" width="215" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="257" y="499" font-size="14" font-weight="400" fill="var(--diagram-text)">素材をつくる</text>
+<text x="257" y="517" font-size="12" fill="var(--diagram-text)">軸になる素材から</text>
+<rect x="395" y="476" width="215" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="502" y="499" font-size="14" font-weight="400" fill="var(--diagram-text)">組み上げて調整</text>
+<text x="502" y="517" font-size="12" fill="var(--diagram-text)">採用と仕上げを決める</text>
+<line x1="368" y1="494" x2="391" y2="494" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="392" y1="514" x2="369" y2="514" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M625 498 L640 498 L640 192 L629 192" fill="none" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<line x1="380" y1="560" x2="380" y2="582" stroke="var(--diagram-line)" stroke-width="1" marker-end="url(#arrow)"/>
+<rect x="240" y="586" width="280" height="56" fill="var(--diagram-node)" stroke="var(--diagram-node-line)" stroke-width="1"/>
+<text x="380" y="609" font-size="14" font-weight="400" fill="var(--diagram-text)">⑥ 公開して確かめる</text>
+<text x="380" y="627" font-size="12" fill="var(--diagram-text)">選ばれ続けるか</text>
+</g>
+</svg>
